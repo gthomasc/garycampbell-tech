@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>What Marshall Rosenberg Taught Me About the Need Underneath the Need</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #faf8f4;
+    --paper: #ffffff;
+    --ink: #14130f;
+    --ink-2: #2a2823;
+    --muted: #6b6657;
+    --rule: #e6e1d5;
+    --accent: oklch(0.55 0.13 55);
+    --accent-soft: oklch(0.95 0.03 55);
+    --highlight: oklch(0.93 0.06 90);
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 19px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 64px 32px 120px;
+  }
+
+  .meta-bar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 40px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, oklch(0.65 0.13 55), oklch(0.5 0.13 30));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+
+  .meta-text { line-height: 1.4; }
+  .meta-text .name { color: var(--ink); font-weight: 600; font-size: 14px; }
+  .meta-text .sub { font-size: 12px; }
+
+  .kicker {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+
+  h1 {
+    font-family: 'Source Serif 4', serif;
+    font-weight: 600;
+    font-size: 46px;
+    line-height: 1.12;
+    letter-spacing: -0.015em;
+    margin: 0 0 28px;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+
+  .deck {
+    font-family: 'Source Serif 4', serif;
+    font-style: italic;
+    font-size: 22px;
+    line-height: 1.5;
+    color: var(--muted);
+    margin: 0 0 48px;
+    text-wrap: pretty;
+  }
+
+  h2 {
+    font-family: 'Source Serif 4', serif;
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    margin: 56px 0 18px;
+    color: var(--ink);
+  }
+
+  h2 .num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: var(--accent);
+    display: block;
+    font-weight: 500;
+    margin-bottom: 6px;
+    letter-spacing: 0.1em;
+  }
+
+  p { margin: 0 0 20px; text-wrap: pretty; }
+
+  .lead-callout {
+    border-left: 3px solid var(--accent);
+    padding: 4px 0 4px 22px;
+    margin: 28px 0 32px;
+    font-size: 22px;
+    line-height: 1.45;
+    font-weight: 500;
+    color: var(--ink);
+    text-wrap: pretty;
+  }
+
+  .pull-question {
+    font-style: italic;
+    font-size: 26px;
+    line-height: 1.35;
+    color: var(--ink);
+    text-align: center;
+    margin: 36px auto;
+    max-width: 540px;
+    padding: 24px 0;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    text-wrap: balance;
+  }
+
+  ul, ol {
+    margin: 0 0 24px;
+    padding-left: 0;
+    list-style: none;
+  }
+
+  ul li, ol li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 12px;
+  }
+
+  ul li::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 0.7em;
+    width: 8px;
+    height: 1px;
+    background: var(--accent);
+  }
+
+  ol { counter-reset: step; }
+  ol li {
+    counter-increment: step;
+    padding-left: 36px;
+  }
+  ol li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 0.05em;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: var(--accent);
+    font-weight: 500;
+    width: 22px;
+    height: 22px;
+    border: 1px solid var(--accent);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--paper);
+  }
+
+  strong { color: var(--ink); font-weight: 600; }
+  em { font-style: italic; }
+
+  .divider {
+    display: flex;
+    justify-content: center;
+    margin: 56px 0;
+    gap: 8px;
+  }
+  .divider span {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--muted);
+    opacity: 0.5;
+  }
+
+  .closing {
+    margin-top: 48px;
+    padding: 28px 28px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+  }
+
+  .closing p:last-child { margin-bottom: 0; }
+
+  .footnote {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.55;
+  }
+
+  .footnote em { color: var(--ink-2); }
+
+  .tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+  }
+  .tag {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: 500;
+  }
+
+  .emphasis {
+    background: linear-gradient(180deg, transparent 60%, var(--highlight) 60%);
+    padding: 0 2px;
+  }
+
+  .two-line-break {
+    height: 8px;
+  }
+
+  @media (max-width: 640px) {
+    .page { padding: 40px 22px 80px; }
+    h1 { font-size: 34px; }
+    .deck { font-size: 19px; }
+    h2 { font-size: 24px; }
+    body { font-size: 17px; }
+    .lead-callout { font-size: 19px; }
+    .pull-question { font-size: 21px; }
+  }
+</style>
+</head>
+<body>
+<article class="page">
+
+  <div class="meta-bar">
+    <div class="avatar">GC</div>
+    <div class="meta-text">
+      <div class="name"><a href="../index.html" style="color: inherit; text-decoration: none;">Gary Campbell</a></div>
+      <div class="sub">Director of IT &middot; Advisor &middot; 8 min read</div>
+    </div>
+  </div>
+
+  <div class="kicker">Essay &middot; Empathy &amp; Leadership</div>
+
+  <h1>What Marshall Rosenberg Taught Me About the Need Underneath the Need</h1>
+
+  <p class="deck">Most resistance isn't disagreement &mdash; it's a need nobody has asked about yet.</p>
+
+  <p>I recently finished Marshall Rosenberg's <em>Nonviolent Communication</em>, and I have a feeling I'm not actually finished with it.</p>
+
+  <p>I found the book indirectly.</p>
+
+  <p>I was listening to Satya Nadella speak at Stanford about AI, innovation, and leadership. He got onto empathy &mdash; developing a sense of where the other person is coming from, as he put it, "not having your amygdala always triggered" &mdash; and he mentioned a book: Marshall Rosenberg's <em>Nonviolent Communication</em>.</p>
+
+  <div class="lead-callout">
+    "It's a great read, if you've not read it."
+  </div>
+
+  <p>That was it. He didn't tell me to read it. He just planted a seed.</p>
+
+  <p>Eventually I picked it up. I found out later that he'd handed the book to Microsoft's senior leadership team when he became CEO in 2014, which made more sense of why it came up at all.</p>
+
+  <p>I've read quite a few books about leadership, communication, and understanding people. This one affected me differently.</p>
+
+  <h2><span class="num">01</span>A way of seeing, not a script</h2>
+
+  <p>Listening to Rosenberg himself mattered. I listened to the audio version &mdash; five hours of him teaching it in his own voice &mdash; and what got me wasn't the four-step framework. It was his voice, his cadence, the way he moved through a conversation.</p>
+
+  <p>In telling his own story, he thanks a sociologist, Michael Hakeem, for helping him see <span class="emphasis">"the scientific limitations and the social and political dangers of practicing psychology in the way that I had been trained: with a pathology-based understanding of human beings."</span> Seeing those limits, he wrote, "stimulated me to search for ways of practicing a different psychology."</p>
+
+  <p>He was not looking for a better way to categorize people. He was looking for a way to be with them.</p>
+
+  <p>That reframed the four familiar elements of NVC &mdash; observations, feelings, needs, and requests. Rosenberg was insistent they were not a script. "NVC is not a set formula," he wrote, and more pointedly:</p>
+
+  <div class="lead-callout">
+    "The essence of NVC is in our consciousness of the four components, not in the actual words that are exchanged."
+  </div>
+
+  <p>But he didn't treat the form as optional either. He gives a chapter to each element. He describes applying them mechanically, without awareness of the underlying purpose, as a stage beginners pass through rather than a misuse of the method.</p>
+
+  <p>The form is scaffolding. The attention it holds in place is the point.</p>
+
+  <p>That distinction matters to me. Because if I simply learn the right sequence of words, I could technically "do NVC" without becoming any more empathetic.</p>
+
+  <p>What seems much harder &mdash; and much more valuable &mdash; is developing the instinct to become curious about what's alive in another person, and in myself.</p>
+
+  <h2><span class="num">02</span>What's underneath</h2>
+
+  <p>That idea kept pulling me down to the root.</p>
+
+  <p>We argue about what someone said. We resist a change at work. We get frustrated with a spouse, a friend, a coworker.</p>
+
+  <p>And underneath all of it, Rosenberg keeps asking about something more fundamental:</p>
+
+  <p class="pull-question">What's alive in this person right now? And what's alive in me?</p>
+
+  <p>That last part has stayed with me.</p>
+
+  <p>If someone resists something I'm trying to accomplish as a leader, I can try harder to persuade them. Or I can get curious.</p>
+
+  <p>What might they be trying to protect? And what's happening in me that makes their resistance hard to sit with?</p>
+
+  <p>Maybe I'm frustrated because I need to see progress. Maybe I'm worried I'm not being effective. And maybe what looks like stubbornness from where I'm standing is someone trying to hold onto a say in something that's happening to them.</p>
+
+  <p>I don't actually know until we have the conversation.</p>
+
+  <p>That's an important distinction. <strong>NVC isn't a better method for diagnosing people. It's almost the opposite.</strong> It's an invitation to stay curious enough to ask.</p>
+
+  <h2><span class="num">03</span>Resistance is information</h2>
+
+  <p>That has also changed how I think about technology.</p>
+
+  <p>I've described my approach as people-centered technology for a while now. This book gave me a sharper way to say what I mean by it.</p>
+
+  <p>People-centered technology doesn't start by defending the solution. It starts with the need.</p>
+
+  <p>Not "how do we get people to use this," but:</p>
+
+  <ul>
+    <li>Where are people hitting friction?</li>
+    <li>What are they trying to accomplish?</li>
+    <li>What are they afraid of losing?</li>
+    <li>What isn't working for them today?</li>
+  </ul>
+
+  <p>Technology becomes one possible strategy for meeting a need, rather than the objective itself.</p>
+
+  <p>And resistance becomes information.</p>
+
+  <p>When someone is worried about AI, I don't have to begin by explaining why they're wrong. There's usually a need underneath the worry &mdash; security, competence, autonomy, trust, contribution.</p>
+
+  <p>Notice that "a job I'm good at" isn't on that list. That's a <em>strategy</em> for meeting several things that are.</p>
+
+  <p>I don't know which need it is. That's the whole point. But I can ask.</p>
+
+  <p>In practice this has changed the small stuff more than the big stuff. A ticket. A complaint about a tool. Someone flagging a concern about a rollout.</p>
+
+  <p>Someone tells me they don't have time for it. That's usually true. It's also usually not the whole thing.</p>
+
+  <p>So instead of solving for the stated objection, I've been trying to listen for what's underneath it &mdash; and then say it back to them as a need rather than as an obstacle. Sometimes that surfaces a strategy nobody had considered, including not doing the rollout that way, or not on that timeline.</p>
+
+  <p>I'm not consistently good at it. But naming what I think I'm hearing, and being wrong out loud often enough to get corrected, has changed those conversations more than I expected.</p>
+
+  <p>And once you understand what someone actually needs, you can often find something that works for the person and the organization, instead of assuming one side has to lose for the other to win.</p>
+
+  <p>I want to be careful here, because there's a version of this that's just persuasion with better manners. Asking about someone's need in order to route around it isn't curiosity. It's a technique.</p>
+
+  <p>Sometimes the organization's need and the person's need genuinely collide, and part of my job is making a call that costs someone something. Curiosity doesn't dissolve that. It just means I can't tell myself I didn't know.</p>
+
+  <h2><span class="num">04</span>The part I'm not sure I can do</h2>
+
+  <p>There are parts of NVC I still find intimidating.</p>
+
+  <p>Rosenberg could stay present in extraordinarily difficult conversations and keep searching beneath someone's words for the feelings and needs underneath them.</p>
+
+  <p>Sometimes his conversations reminded me of Columbo. The apparently simple question. Then another. Then starting to walk away, turning around, and saying, "Oh, just one more thing."</p>
+
+  <p>Not confrontational, but working gently beneath the surface until something previously hidden becomes visible.</p>
+
+  <p>The difference is that Columbo already knew what he was looking for. Rosenberg didn't. He was asking without a theory of the case. That's the much harder version, and it's the part I'm not sure I can do yet.</p>
+
+  <p>Some of the examples in the book are extraordinary &mdash; anger, hostility, situations that were genuinely unsafe. I finished a few of them thinking, <em>I understand what you're doing. I'm not sure I could do it.</em></p>
+
+  <p>That skepticism feels important to hold onto. This isn't magic. Empathy doesn't guarantee another person's response, and there are situations where safety has to come first.</p>
+
+  <p>But one story in the book helped me see how someone actually begins.</p>
+
+  <p>Rosenberg describes a friend, Sam Williams, who jotted the basic components of the process on a three-by-five card and used it as a cheat sheet at work. When his boss confronted him, Sam would stop, look at the card in his hand, and take the time to remember how he wanted to respond. He used it at home too, pulling it out whenever there was an argument in the family.</p>
+
+  <p>After about a month, he felt comfortable enough to put it away.</p>
+
+  <p>Then one evening he and Scottie, his four-year-old, got into a conflict over the television, and it wasn't going well.</p>
+
+  <div class="lead-callout">
+    "Daddy," Scottie said urgently, "get the card!"
+  </div>
+
+  <p>I loved that. The card wasn't the destination. It was scaffolding.</p>
+
+  <p>Maybe getting better at this isn't about reading a book and suddenly communicating perfectly. Maybe it's about practicing a different way of paying attention until some of that attention becomes instinctive.</p>
+
+  <h2><span class="num">05</span>Where practice starts</h2>
+
+  <p>I've already caught myself doing it in small ways.</p>
+
+  <p>A few weeks ago I was in the sauna at the gym after a lift, talking with two guys I'd never met. One of those unexpectedly good conversations with people who had been strangers twenty minutes earlier.</p>
+
+  <p>I noticed myself asking slightly different questions. I was more curious about what was underneath what they were telling me.</p>
+
+  <p>On my way out I said something like, "Thanks. Good conversation."</p>
+
+  <p>Walking to my car, I realized that wasn't quite what I meant.</p>
+
+  <p>What I actually wanted to say was what the conversation had given me. It had met something in me &mdash; a need for connection and camaraderie.</p>
+
+  <p>Now, I'm not going to walk around the gym announcing that strangers have met my need for human connection. That isn't me.</p>
+
+  <p>But I could have said, "I really enjoyed talking with you guys. It's nice actually connecting with people here."</p>
+
+  <p>It's a tiny difference. But that's probably where practice starts.</p>
+
+  <p>Not learning to sound like Marshall Rosenberg. Learning to notice a little more of what's actually happening in myself and another person, and then finding language that's genuinely my own.</p>
+
+  <div class="divider"><span></span><span></span><span></span></div>
+
+  <h2 style="margin-top: 0;">The need underneath the need</h2>
+
+  <p>Rosenberg kept bringing me back underneath all the complexity.</p>
+
+  <p>Human beings have needs. Our strategies for meeting them collide. Our language obscures them. Our judgments obscure them. And sometimes what we're certain we need isn't the need at all &mdash; it's just the strategy we've attached ourselves to for meeting something deeper.</p>
+
+  <p>That's probably why I don't feel finished with this book. I expect I'll read it again. Not to memorize the four steps, but to get better at seeing what Rosenberg was trying to see.</p>
+
+  <p>Satya Nadella never told me to read this book. He said it was a great read if I hadn't read it, in the middle of a talk about something else, and the thread stayed with me until I followed it.</p>
+
+  <p>He planted a seed. So I'll leave one here.</p>
+
+  <div class="closing">
+    <p>The next time you notice yourself strongly wanting something &mdash; or strongly resisting something &mdash; try going one level deeper.</p>
+    <p>What need are you actually trying to meet?</p>
+    <p><strong>And is the thing you think you need really the need?</strong> Or is it just one possible way of meeting something much more fundamental?</p>
+  </div>
+
+  <div class="footnote">
+    <em>Inspired by</em> Nonviolent Communication: A Language of Life <em>by Marshall B. Rosenberg, PhD.</em>
+    <div class="tag-row">
+      <span class="tag">#NonviolentCommunication</span>
+      <span class="tag">#Empathy</span>
+      <span class="tag">#Leadership</span>
+      <span class="tag">#PeopleCenteredTechnology</span>
+      <span class="tag">#ChangeManagement</span>
+    </div>
+  </div>
+
+</article>
+</body>
+</html>
