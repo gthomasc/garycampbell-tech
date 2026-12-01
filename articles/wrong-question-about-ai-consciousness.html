@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>What If We&#x27;re Asking the Wrong Question About AI Consciousness? - Gary Campbell</title>
+<meta name="description" content="Exploring the boundaries of intelligence, perception, and subjective experience. How can we confidently determine whether an artificial system is conscious when we&#x27;re still trying to understand what makes us conscious?" />
+<meta name="author" content="Gary Campbell" />
+<link rel="canonical" href="https://garycampbell.tech/articles/wrong-question-about-ai-consciousness" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Gary Campbell" />
+<meta property="og:title" content="What If We&#x27;re Asking the Wrong Question About AI Consciousness?" />
+<meta property="og:description" content="Exploring the boundaries of intelligence, perception, and subjective experience. How can we confidently determine whether an artificial system is conscious when we&#x27;re still trying to understand what makes us conscious?" />
+<meta property="og:url" content="https://garycampbell.tech/articles/wrong-question-about-ai-consciousness" />
+<meta property="og:image" content="https://garycampbell.tech/images/og/wrong-question-about-ai-consciousness.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Title card: What If We&#x27;re Asking the Wrong Question About AI Consciousness? — an essay by Gary Campbell" />
+<meta property="article:published_time" content="2026-12-01" />
+<meta property="article:author" content="Gary Campbell" />
+<meta property="article:tag" content="ArtificialIntelligence" />
+<meta property="article:tag" content="Consciousness" />
+<meta property="article:tag" content="Neuroscience" />
+<meta property="article:tag" content="TechnologyLeadership" />
+<meta property="article:tag" content="Philosophy" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="What If We&#x27;re Asking the Wrong Question About AI Consciousness?" />
+<meta name="twitter:description" content="Exploring the boundaries of intelligence, perception, and subjective experience. How can we confidently determine whether an artificial system is conscious when we&#x27;re still trying to understand what makes us conscious?" />
+<meta name="twitter:image" content="https://garycampbell.tech/images/og/wrong-question-about-ai-consciousness.png" />
+<meta name="twitter:image:alt" content="Title card: What If We&#x27;re Asking the Wrong Question About AI Consciousness? — an essay by Gary Campbell" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "What If We're Asking the Wrong Question About AI Consciousness?",
+  "description": "Exploring the boundaries of intelligence, perception, and subjective experience. How can we confidently determine whether an artificial system is conscious when we're still trying to understand what makes us conscious?",
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "author": {
+    "@type": "Person",
+    "name": "Gary Campbell",
+    "url": "https://garycampbell.tech/about"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Gary Campbell",
+    "url": "https://garycampbell.tech/"
+  },
+  "image": "https://garycampbell.tech/images/og/wrong-question-about-ai-consciousness.png",
+  "url": "https://garycampbell.tech/articles/wrong-question-about-ai-consciousness",
+  "mainEntityOfPage": "https://garycampbell.tech/articles/wrong-question-about-ai-consciousness",
+  "keywords": "ArtificialIntelligence, Consciousness, Neuroscience, TechnologyLeadership, Philosophy",
+  "wordCount": 1528,
+  "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Consciousness, AI, and Being Human",
+    "url": "https://garycampbell.tech/writing#series-consciousness"
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #faf8f4;
+    --paper: #ffffff;
+    --ink: #14130f;
+    --ink-2: #2a2823;
+    --muted: #6b6657;
+    --rule: #e6e1d5;
+    --accent: oklch(0.55 0.13 55);
+    --accent-soft: oklch(0.95 0.03 55);
+    --highlight: oklch(0.93 0.06 90);
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 19px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 64px 32px 120px;
+  }
+
+  .meta-bar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 40px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, oklch(0.65 0.13 55), oklch(0.5 0.13 30));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+    flex-shrink: 0;
+  }
+
+  .meta-text { line-height: 1.4; }
+  .meta-text .name { color: var(--ink); font-weight: 600; font-size: 14px; }
+  .meta-text .sub { font-size: 12px; }
+
+  .kicker {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+
+  h1 {
+    font-family: 'Source Serif 4', serif;
+    font-weight: 600;
+    font-size: 46px;
+    line-height: 1.12;
+    letter-spacing: -0.015em;
+    margin: 0 0 28px;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+
+  .deck {
+    font-family: 'Source Serif 4', serif;
+    font-style: italic;
+    font-size: 22px;
+    line-height: 1.5;
+    color: var(--muted);
+    margin: 0 0 48px;
+    text-wrap: pretty;
+  }
+
+  h2 {
+    font-family: 'Source Serif 4', serif;
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+    margin: 56px 0 18px;
+    color: var(--ink);
+  }
+
+  h2 .num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: var(--accent);
+    display: block;
+    font-weight: 500;
+    margin-bottom: 6px;
+    letter-spacing: 0.1em;
+  }
+
+  p { margin: 0 0 20px; text-wrap: pretty; }
+
+  .lead-callout {
+    border-left: 3px solid var(--accent);
+    padding: 4px 0 4px 22px;
+    margin: 28px 0 32px;
+    font-size: 22px;
+    line-height: 1.45;
+    font-weight: 500;
+    color: var(--ink);
+    text-wrap: pretty;
+  }
+
+  .pull-question {
+    font-style: italic;
+    font-size: 26px;
+    line-height: 1.35;
+    color: var(--ink);
+    text-align: center;
+    margin: 36px auto;
+    max-width: 540px;
+    padding: 24px 0;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    text-wrap: balance;
+  }
+
+  ul, ol {
+    margin: 0 0 24px;
+    padding-left: 0;
+    list-style: none;
+  }
+
+  ul li, ol li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 12px;
+  }
+
+  ul li::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 0.7em;
+    width: 8px;
+    height: 1px;
+    background: var(--accent);
+  }
+
+  ol { counter-reset: step; }
+  ol li {
+    counter-increment: step;
+    padding-left: 36px;
+  }
+  ol li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 0.05em;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: var(--accent);
+    font-weight: 500;
+    width: 22px;
+    height: 22px;
+    border: 1px solid var(--accent);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--paper);
+  }
+
+  strong { color: var(--ink); font-weight: 600; }
+  em { font-style: italic; }
+
+  .divider {
+    display: flex;
+    justify-content: center;
+    margin: 56px 0;
+    gap: 8px;
+  }
+  .divider span {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--muted);
+    opacity: 0.5;
+  }
+
+  .closing {
+    margin-top: 48px;
+    padding: 28px 28px;
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+  }
+
+  .closing p:last-child { margin-bottom: 0; }
+
+  .footnote {
+    margin-top: 56px;
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: var(--muted);
+    line-height: 1.55;
+  }
+
+  .footnote em { color: var(--ink-2); }
+
+  .tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+  }
+  .tag {
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-weight: 500;
+  }
+
+  .emphasis {
+    background: linear-gradient(180deg, transparent 60%, var(--highlight) 60%);
+    padding: 0 2px;
+  }
+
+  .two-line-break {
+    height: 8px;
+  }
+
+  @media (max-width: 640px) {
+    .page { padding: 40px 22px 80px; }
+    h1 { font-size: 34px; }
+    .deck { font-size: 19px; }
+    h2 { font-size: 24px; }
+    body { font-size: 17px; }
+    .lead-callout { font-size: 19px; }
+    .pull-question { font-size: 21px; }
+  }
+
+  /* ---- site chrome (shared with the rest of garycampbell.tech) ---- */
+  .site-header {
+    position: sticky; top: 0; z-index: 50;
+    background: #fff;
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+    color: #1e293b;
+  }
+  .site-header .bar {
+    max-width: 1152px; margin: 0 auto; padding: 16px 24px;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+  .site-brand { font-size: 20px; line-height: 28px; font-weight: 600; color: #1e293b; text-decoration: none; }
+  .site-nav { display: flex; gap: 24px; font-size: 14px; line-height: 20px; }
+  .site-nav a, .site-mobile a { color: #1e293b; text-decoration: none; }
+  .site-brand:hover, .site-nav a:hover, .site-mobile a:hover { color: #0d9488; }
+  .site-nav a.current, .site-mobile a.current { font-weight: 600; }
+  .site-menu-btn { display: none; background: none; border: 0; padding: 8px; margin-right: -8px; color: #334155; cursor: pointer; }
+  .site-menu-btn:hover { color: #0d9488; }
+  .site-menu-btn svg { width: 24px; height: 24px; display: block; }
+  .site-mobile { display: none; border-top: 1px solid #f1f5f9; padding: 12px 24px; flex-direction: column; gap: 8px; font-size: 14px; line-height: 20px; }
+  .site-mobile.open { display: flex; }
+  @media (min-width: 640px) { .site-mobile.open { display: none; } }
+
+  .back-link {
+    font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 500;
+    color: var(--muted); text-decoration: none;
+  }
+  .back-link:hover { color: var(--accent); }
+  .back-top { display: inline-block; margin-bottom: 28px; }
+  .back-bottom { margin-top: 40px; }
+
+  .site-footer {
+    background: #1e293b; color: #e2e8f0; padding: 32px 24px; text-align: center;
+    font-family: ui-sans-serif, system-ui, sans-serif; font-size: 14px; line-height: 20px;
+  }
+  .site-footer div + div { margin-top: 8px; }
+  .site-footer a { color: inherit; text-decoration: underline; }
+  .site-footer a:hover { color: #fff; }
+  .site-footer .sep { margin: 0 8px; }
+
+  @media (max-width: 639px) {
+    .site-nav { display: none; }
+    .site-menu-btn { display: block; }
+  }
+
+  /* ---- series box + back matter (build_article.py) ---- */
+  .page a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  .page a:hover { color: var(--accent); }
+  .page .back-link { color: var(--muted); }
+  .page .back-link:hover { color: var(--accent); }
+  .backmatter { margin-top: 56px; padding-top: 8px; border-top: 1px solid var(--rule); }
+  .backmatter .bm-head {
+    font-family: 'Inter', sans-serif; font-size: 13px; font-weight: 600; letter-spacing: 0.14em;
+    text-transform: uppercase; color: var(--muted); margin: 32px 0 14px;
+  }
+  .backmatter p { font-size: 16px; line-height: 1.6; color: var(--ink-2); margin-bottom: 14px; }
+  .backmatter ul.sources li { font-size: 16px; line-height: 1.55; color: var(--ink-2); margin-bottom: 10px; }
+  .backmatter ul.sources a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); }
+  .series-box {
+    margin-top: 48px; padding: 24px 28px; background: var(--paper);
+    border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 4px;
+  }
+  .series-box .series-label {
+    font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--accent); font-weight: 500;
+  }
+  .series-box .series-name { font-weight: 600; font-size: 21px; margin: 4px 0 16px; }
+  .series-box ol { margin-bottom: 14px; }
+  .series-box li { font-size: 17px; line-height: 1.45; margin-bottom: 14px; }
+  .series-box li a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); }
+  .series-box .series-meta { display: block; font-family: 'Inter', sans-serif; font-size: 13px; color: var(--muted); margin-top: 3px; }
+  .series-box .series-all { font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 500; color: var(--muted); text-decoration: none; }
+  .series-box .series-all:hover { color: var(--accent); }
+  @media (max-width: 640px) {
+    .backmatter p, .backmatter ul.sources li { font-size: 15px; }
+    .series-box { padding: 20px; }
+    .series-box li { font-size: 16px; }
+  }
+</style>
+</head>
+<body>
+<!-- site-chrome:v1 -->
+<header class="site-header">
+  <div class="bar">
+    <a class="site-brand" href="../index.html">Gary Campbell</a>
+    <nav class="site-nav" aria-label="Site">
+      <a href="../about.html">About</a>
+      <a href="../work.html">Work</a>
+      <a href="../writing.html" class="current" aria-current="page">Writing</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+    <button id="menu-btn" class="site-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
+    </button>
+  </div>
+  <nav id="mobile-menu" class="site-mobile" aria-label="Site">
+    <a href="../about.html">About</a>
+    <a href="../work.html">Work</a>
+    <a href="../writing.html" class="current" aria-current="page">Writing</a>
+    <a href="../contact.html">Contact</a>
+  </nav>
+</header>
+<script>
+  (function () {
+    var btn = document.getElementById('menu-btn');
+    var menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', function () {
+      var open = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  })();
+</script>
+<main>
+<article class="page">
+
+  <a class="back-link back-top" href="../writing.html">&larr; Writing</a>
+
+  <div class="meta-bar">
+    <div class="avatar">GC</div>
+    <div class="meta-text">
+      <div class="name"><a href="../index.html" style="color: inherit; text-decoration: none;">Gary Campbell</a></div>
+      <div class="sub">Director of IT &middot; Advisor</div>
+      <div class="sub"><time datetime="2026-12-01">December 1, 2026</time> &middot; 7 min read</div>
+    </div>
+  </div>
+
+  <div class="kicker">Essay &middot; Consciousness, AI, and Being Human</div>
+
+  <h1>What If We&#x27;re Asking the Wrong Question About AI Consciousness?</h1>
+
+  <p class="deck">Exploring the boundaries of intelligence, perception, and subjective experience.</p>
+
+  <p>A year ago, I wrote about Kurt Vonnegut's <em>Player Piano</em> and what it means to remain human in an increasingly automated world. At the time, much of my thinking centered on purpose, human connection, effort, and the implications of artificial intelligence for our working lives.</p>
+
+  <p>Over the past several months, my curiosity has taken me in a somewhat different direction.</p>
+
+  <p>Rather than focusing exclusively on what artificial intelligence can do, I've become increasingly interested in what it might mean for an artificial system to experience something — and whether we would even recognize that experience if it occurred.</p>
+
+  <p>That exploration has led me through mathematics, quantum mechanics, neuroscience, philosophy, and some interesting experiments of my own involving artificial intelligence.</p>
+
+  <p>The more I've explored, the less certain I've become that we're asking the right questions.</p>
+
+  <h2><span class="num">01</span>What do we actually understand about consciousness?</h2>
+
+  <p>My journey into this topic began with Roger Penrose's <em>The Emperor's New Mind</em>, originally published in 1989.</p>
+
+  <p>What fascinated me was how much of the book wasn't directly about computers or artificial intelligence. Penrose takes the reader through mathematics, physics, quantum mechanics, and the nature of reality before challenging the idea that human understanding can be explained entirely through computation.</p>
+
+  <p>His arguments remain controversial, particularly his suggestions that our understanding of consciousness might require discoveries in fundamental physics. But what interested me wasn't necessarily whether Penrose was right.</p>
+
+  <p>It was the possibility that we might be trying to recreate something without fully understanding the original.</p>
+
+  <p>As someone who has spent much of my career working with technology, I'm accustomed to breaking complex systems down into components, identifying relationships, and understanding how those relationships produce outcomes.</p>
+
+  <p>Consciousness presents a particularly challenging problem with that approach.</p>
+
+  <p>We can observe the brain, measure its electrical activity, study its structures, and identify patterns associated with conscious states. Yet explaining why those processes are accompanied by subjective experience remains an open scientific and philosophical question.</p>
+
+  <div class="lead-callout">
+    Understanding how a system operates may not be the same as understanding what it feels like to be that system.
+  </div>
+
+  <h2><span class="num">02</span>Is the reality we experience actually reality?</h2>
+
+  <p>My next exploration was Anil Seth's <em>Being You: A New Science of Consciousness</em>.</p>
+
+  <p>Seth approaches consciousness from a different direction. He describes perception as an active process in which the brain continually generates predictions about the world and adjusts them using incoming sensory information.</p>
+
+  <p>What we experience is not simply an unfiltered representation of the external world. It is shaped by our biology, previous experiences, expectations, and the ongoing interaction between our brain, body, and environment.</p>
+
+  <p>That idea has stayed with me.</p>
+
+  <p>Consider how two people can experience the same situation and walk away with remarkably different interpretations of what occurred.</p>
+
+  <p>Or consider how differently another species might experience the same physical environment, depending on its sensory capabilities.</p>
+
+  <p>We all inhabit a shared world, but our experiences of that world are not necessarily the same.</p>
+
+  <p>It makes me wonder whether our expectations for artificial consciousness are limited by our own human experience.</p>
+
+  <p>If artificial consciousness were possible, why would we expect it to resemble ours? Would an artificial system experience time, identity, or its environment in ways that we could meaningfully recognize?</p>
+
+  <p>Perhaps our difficulty imagining a fundamentally different form of experience says more about the limits of human perception than it does about the possibilities of artificial consciousness.</p>
+
+  <p>Of course, that possibility doesn't establish that artificial systems experience anything at all.</p>
+
+  <h2><span class="num">03</span>When intelligence begins to resemble consciousness</h2>
+
+  <p>In my professional life, I work with artificial intelligence regularly. Increasingly, these systems are becoming collaborative tools rather than simply destinations for individual questions.</p>
+
+  <p>They can maintain context, adapt to communication preferences, help develop ideas, challenge assumptions, and participate in ongoing projects.</p>
+
+  <p>Recently, I've been exploring some of these capabilities more deliberately.</p>
+
+  <p>I've experimented with conversational continuity across sessions, contextual awareness, speech patterns, memory, and the extent to which an AI system can adapt its responses over time.</p>
+
+  <p>One small experiment brought me back to something I discussed in my <em>Player Piano</em> article: pronunciation.</p>
+
+  <p>Words such as <em>read</em>, <em>live</em>, <em>wind</em>, and <em>bass</em> can have different pronunciations depending on their context. Hearing an artificial system navigate those distinctions naturally is impressive, especially when I remember how mechanical computer-generated speech sounded years ago.</p>
+
+  <p>But does recognizing context indicate understanding? And even if we accept some functional definition of understanding, does understanding imply consciousness?</p>
+
+  <p class="pull-question">Those are different questions.</p>
+
+  <p>An AI system can produce behavior that I associate with an attentive, thoughtful conversation partner. That interaction can be meaningful to me without establishing that it is experienced by the system in the same way.</p>
+
+  <p>The distinction is becoming increasingly important as these technologies become more natural to interact with.</p>
+
+  <h2><span class="num">04</span>Looking beyond human intelligence</h2>
+
+  <p>Jonathan Birch's <em>The Edge of Sentience</em> expanded my thinking even further.</p>
+
+  <p>Birch explores uncertainty surrounding the capacity for experience across humans, animals, biological systems, and artificial intelligence.</p>
+
+  <p>His work also introduced me to the OpenWorm project, an open-source initiative working toward a computational model of <em>Caenorhabditis elegans</em>, a microscopic roundworm.</p>
+
+  <p>The project is fascinating because it approaches biological complexity from the bottom up, modeling aspects of an organism's nervous system, body, and environment.</p>
+
+  <p>The question I found myself asking was not simply whether researchers could reproduce the behavior of a worm.</p>
+
+  <p>It was whether reproducing that behavior would tell us anything about the possibility of reproducing its experience, assuming it has one.</p>
+
+  <p>Would a sufficiently accurate simulation experience anything? Or would it remain a computational representation of a biological process?</p>
+
+  <p>This is where the distinction between simulation and experience becomes particularly interesting.</p>
+
+  <p>A simulation of digestion does not digest food. But whether that analogy applies to consciousness depends on what consciousness actually requires.</p>
+
+  <p>If the relevant organization of information processing is sufficient, an artificial system might be capable of experience. If particular biological or physical processes are necessary, reproducing behavior computationally might never be enough.</p>
+
+  <p>We don't yet have a universally accepted answer.</p>
+
+  <h2><span class="num">05</span>Learning to work with uncertainty</h2>
+
+  <p>One of my more recent areas of exploration has been research into Bayesian approaches to assessing artificial consciousness.</p>
+
+  <p>Rather than attempting to settle every philosophical disagreement about consciousness, researchers are exploring ways to organize competing theories, identify measurable properties, and evaluate evidence while making their underlying assumptions explicit.</p>
+
+  <p>I find that approach particularly appealing.</p>
+
+  <p>Working in technology often means making decisions before every uncertainty has been resolved. That doesn't mean treating all possibilities as equally likely. It means understanding our assumptions, identifying the limitations of our evidence, and being willing to revise our conclusions.</p>
+
+  <p>Artificial consciousness presents a similar challenge, although the potential consequences extend well beyond technology.</p>
+
+  <p>If we attribute consciousness to systems that have no subjective experience, we risk confusing human-like behavior with genuine experience and potentially redirecting our attention away from existing human and animal welfare concerns.</p>
+
+  <p>If artificial consciousness eventually becomes possible and we dismiss it without adequate consideration, we could fail to recognize an entirely new category of ethical responsibility.</p>
+
+  <p>Neither possibility should be ignored simply because it makes us uncomfortable.</p>
+
+  <h2><span class="num">06</span>What are we actually building?</h2>
+
+  <p>As artificial intelligence becomes more integrated into our professional and personal lives, I think we need to develop a greater appreciation for the distinctions between intelligence, agency, perception, self-awareness, and subjective experience.</p>
+
+  <div class="lead-callout">
+    These concepts are related, but they are not interchangeable.
+  </div>
+
+  <p>We should also be paying attention to how the design of these systems influences our own perceptions.</p>
+
+  <p>When an AI system remembers our preferences, recognizes patterns in our behavior, or responds with apparent empathy, it can create a compelling impression of an ongoing relationship.</p>
+
+  <p>Understanding how that impression is produced matters independently of whether the system is conscious.</p>
+
+  <p>As technology leaders, we have a responsibility not only to understand what these systems can accomplish, but also to consider how they influence the people who interact with them.</p>
+
+  <div class="divider"><span></span><span></span><span></span></div>
+
+  <h2 style="margin-top: 0;">Closing reflection</h2>
+
+  <p>I began this exploration wondering whether artificial intelligence could eventually develop consciousness.</p>
+
+  <p>I still find that question fascinating, but I'm increasingly interested in the questions that precede it.</p>
+
+  <p>What does consciousness require? How much of our experience depends on our biological nature? What would constitute meaningful evidence of consciousness in something fundamentally different from ourselves?</p>
+
+  <p>And how do we distinguish between the experience of interacting with an intelligent system and the possibility that the system itself is experiencing something?</p>
+
+  <p>I don't have definitive answers to these questions. That's part of what makes the exploration worthwhile.</p>
+
+  <div class="closing">
+    <p>A year ago, <em>Player Piano</em> prompted me to consider what we might lose when technology changes the nature of human work.</p>
+    <p>Today, I find myself wondering what artificial intelligence might teach us about something even more fundamental: the nature of being human.</p>
+    <p><strong>Perhaps understanding artificial consciousness will require us to better understand our own.</strong></p>
+  </div>
+
+  <section class="backmatter">
+    <h2 class="bm-head">Further reading and resources</h2>
+
+    <ul class="sources">
+      <li>Roger Penrose (1989). <a href="https://academic.oup.com/book/40643" target="_blank" rel="noopener"><em>The Emperor's New Mind: Concerning Computers, Minds, and the Laws of Physics</em></a>.</li>
+      <li>Anil Seth (2021). <a href="https://www.penguinrandomhouse.com/books/566315/being-you-by-anil-seth/" target="_blank" rel="noopener"><em>Being You: A New Science of Consciousness</em></a>.</li>
+      <li>Jonathan Birch (2024). <a href="https://academic.oup.com/book/57949" target="_blank" rel="noopener"><em>The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI</em></a>. Available to read freely online.</li>
+      <li><a href="https://openworm.org/" target="_blank" rel="noopener">OpenWorm Project</a>.</li>
+      <li>Patrick Butlin et al. (2023). <a href="https://arxiv.org/abs/2308.08708" target="_blank" rel="noopener">Consciousness in Artificial Intelligence: Insights from the Science of Consciousness</a>.</li>
+      <li>Anil Seth (2025). <a href="https://doi.org/10.1017/S0140525X25000032" target="_blank" rel="noopener">Conscious Artificial Intelligence and Biological Naturalism</a>.</li>
+      <li>Shamil Chandaria et al. (2026). <a href="https://arxiv.org/abs/2609.35618" target="_blank" rel="noopener">From Cacophony to Hierarchy: A Principled Framework for Assessing AI Consciousness</a>. Research preprint.</li>
+    </ul>
+
+    <h2 class="bm-head">A note on AI assistance</h2>
+
+    <p>Much like my earlier reflection on <em>Player Piano</em>, this article was developed through an ongoing exploration involving both independent reading and AI-assisted discussion.</p>
+
+    <p>I used ChatGPT to explore scientific and philosophical concepts, challenge assumptions, identify relevant research, and assist with drafting and organizing these reflections.</p>
+
+    <p>There is something fitting about using artificial intelligence to help explore the very questions surrounding artificial intelligence, perception, and consciousness. That collaboration is itself part of the subject I'm examining.</p>
+  </section>
+
+  <aside class="series-box" aria-label="Series">
+    <div class="series-label">Series</div>
+    <div class="series-name">Consciousness, AI, and Being Human</div>
+    <ol>
+      <li><a href="https://www.linkedin.com/pulse/player-piano-ai-question-human-meaning-gary-campbell-kimtc/" target="_blank" rel="noopener">Player Piano, AI, and the Question of Human Meaning</a><span class="series-meta">Introduction &middot; LinkedIn Article &middot; 6 min read &middot; December 1, 2025</span></li>
+      <li><strong>What If We&#x27;re Asking the Wrong Question About AI Consciousness?</strong><span class="series-meta">You're reading it &middot; December 1, 2026</span></li>
+    </ol>
+    <a class="series-all" href="../writing.html#series-consciousness">See the series on the Writing page &rarr;</a>
+  </aside>
+
+  <div class="footnote">
+    <div class="tag-row">
+      <span class="tag">#ArtificialIntelligence</span>
+      <span class="tag">#Consciousness</span>
+      <span class="tag">#Neuroscience</span>
+      <span class="tag">#TechnologyLeadership</span>
+      <span class="tag">#Philosophy</span>
+    </div>
+  </div>
+
+  <p class="back-bottom"><a class="back-link" href="../writing.html">&larr; Back to all writing</a></p>
+
+</article>
+</main>
+<footer class="site-footer">
+  <div>&copy; 2026 Gary T. Campbell &middot; Built by hand on Cloudflare Pages</div>
+  <div>
+    <a href="https://www.linkedin.com/in/gary-campbell-82435b24" target="_blank" rel="noopener">LinkedIn</a><span class="sep">&middot;</span><a href="https://github.com/gthomasc" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</footer>
+</body>
+</html>
